@@ -1,0 +1,19 @@
+Designator,Quantity,Component,Value/Part,Package/Footprint,Notes
+U1,1,ESP32 DEVKIT V1,38-pin module,2x19 header,Main MCU
+U2,1,Mini MP1584EN buck converter module,12V to 5V,Module footprint,Step-down converter from 12V input
+U3,1,AMS1117-3.3,3.3V regulator,SOT-223,Creates external 3.3V rail
+U4,1,TTL to RS485 module,3.3V-compatible preferred,Module header,RS485 interface
+U5,1,DS3231 RTC module,I2C RTC,Header module,Real-time clock
+U6,1,0.96 inch OLED display,I2C OLED,4-pin header,Display module
+S1,1,DHT22 sensor,Temperature and humidity sensor,3-pin or 4-pin footprint,Environmental sensor
+SW1,1,Tactile switch,RESET,6x6mm tactile switch,EN to GND
+SW2,1,Tactile switch,BOOT/CONFIG,6x6mm tactile switch,GPIO0 to GND
+D1,1,Indicator LED,Green LED,0805 or 3mm through-hole,GPIO2 status LED
+R1,1,Resistor,330R,0805 or through-hole,LED current limit
+R2,1,Resistor,10k,0805 or through-hole,DHT22 data pull-up to 3V3_EXT
+J1,1,Terminal block,2-pin 5.08mm,Terminal block,Main power input GND and 12V+
+J2,1,Right-angle terminal block,4-pin 5.08mm,Right-angle terminal block,RS485 A+ B- GND 12V+
+C1,1,Capacitor,10uF,Electrolytic or ceramic,AMS1117 input capacitor
+C2,1,Capacitor,10uF,Electrolytic or ceramic,AMS1117 output capacitor
+C3,1,Capacitor,100nF,Ceramic,Optional decoupling near 3V3_EXT modules
+

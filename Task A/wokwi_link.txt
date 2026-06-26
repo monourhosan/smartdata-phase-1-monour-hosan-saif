@@ -1,0 +1,5 @@
+Paste the final Wokwi share link here after uploading or importing the project into Wokwi.
+
+Suggested project name:
+SmartData Phase 1 - ESP32 Environmental MQTT Node
+

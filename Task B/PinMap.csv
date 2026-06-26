@@ -1,0 +1,13 @@
+Function,ESP32 Pin,Direction,Connected Device,Notes
+I2C SDA,GPIO21,Bidirectional,OLED SDA and DS3231 SDA,Shared I2C bus
+I2C SCL,GPIO22,Output,OLED SCL and DS3231 SCL,Shared I2C bus
+DHT22 DATA,GPIO4,Input, DHT22 DATA,Use 10k pull-up to 3V3_EXT
+RS485 RO,GPIO16,Input,RS485 module RO,ESP32 Serial2 RX
+RS485 DI,GPIO17,Output,RS485 module DI,ESP32 Serial2 TX
+RS485 DE/RE,GPIO27,Output,RS485 module DE and RE tied together,Direction control
+BOOT/CONFIG,GPIO0,Input,BOOT tactile switch,Button pulls GPIO0 to GND
+Indicator LED,GPIO2,Output,LED through 330R resistor,Required status LED
+RESET,EN,Input,RESET tactile switch,Button pulls EN to GND
+ESP32 Power,VIN,Power input,5V_BUCK,Do not use ESP32 3V3 to power external modules
+Ground,GND,Power ground,All modules,Common ground
+

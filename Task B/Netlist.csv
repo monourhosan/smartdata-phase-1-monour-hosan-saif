@@ -1,0 +1,21 @@
+Net,Connection 1,Connection 2,Connection 3,Connection 4,Connection 5,Notes
+12V_IN,J1 pin 2,U2 MP1584EN IN+,J2 pin 4,,,Main 12V input and 12V output to RS485 terminal
+GND,J1 pin 1,U2 IN-,U2 OUT-,U1 ESP32 GND,J2 pin 3,Common board ground
+GND,U3 AMS1117 GND,U4 RS485 GND,U5 DS3231 GND,U6 OLED GND,S1 DHT22 GND,Common module ground
+5V_BUCK,U2 MP1584EN OUT+,U1 ESP32 VIN,U3 AMS1117 VIN,C1 positive,,Buck output rail
+3V3_EXT,U3 AMS1117 VOUT,U4 RS485 VCC,U5 DS3231 VCC,U6 OLED VCC,S1 DHT22 VCC,External 3.3V rail
+3V3_EXT,R2 10k side 1,C2 positive,,,,DHT22 pull-up and output decoupling
+SDA,U1 GPIO21,U5 DS3231 SDA,U6 OLED SDA,,,I2C data
+SCL,U1 GPIO22,U5 DS3231 SCL,U6 OLED SCL,,,I2C clock
+DHT_DATA,U1 GPIO4,S1 DHT22 DATA,R2 10k side 2,,,DHT22 data with pull-up
+RS485_RO,U1 GPIO16,U4 RS485 RO,,,,UART2 RX
+RS485_DI,U1 GPIO17,U4 RS485 DI,,,,UART2 TX
+RS485_DE_RE,U1 GPIO27,U4 RS485 DE,U4 RS485 RE,,,Direction control
+RS485_A,J2 pin 1,U4 RS485 A+,,,,Differential bus A
+RS485_B,J2 pin 2,U4 RS485 B-,,,,Differential bus B
+BOOT_SW,U1 GPIO0,SW2 side 1,,,,Boot/config button
+RESET_SW,U1 EN,SW1 side 1,,,,Reset button
+LED_GPIO2,U1 GPIO2,R1 330R side 1,,,,Indicator LED drive
+LED_ANODE,R1 330R side 2,D1 anode,,,,LED current limit
+GND,D1 cathode,SW1 side 2,SW2 side 2,C1 negative,C2 negative,Return paths
+

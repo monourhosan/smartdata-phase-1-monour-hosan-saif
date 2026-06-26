@@ -1,0 +1,62 @@
+{
+  "projectTitle": "SmartData Phase 1 - IoT Edge Gateway PCB - Monour Hosan Saif",
+  "toolchain": "EasyEDA",
+  "boardConstraints": {
+    "layers": 1,
+    "preferredCopperLayer": "BottomLayer",
+    "goal": "compact single-layer board",
+    "notes": [
+      "Use GND copper pour",
+      "Keep ESP32 antenna area clear",
+      "Place terminal blocks on board edges",
+      "Do not power external 3.3V modules from ESP32 DEVKIT 3V3 pin"
+    ]
+  },
+  "powerRails": [
+    {
+      "name": "12V_IN",
+      "source": "J1 pin 2",
+      "loads": ["MP1584EN IN+", "J2 pin 4"]
+    },
+    {
+      "name": "5V_BUCK",
+      "source": "MP1584EN OUT+",
+      "loads": ["ESP32 VIN", "AMS1117 VIN"]
+    },
+    {
+      "name": "3V3_EXT",
+      "source": "AMS1117 VOUT",
+      "loads": ["OLED VCC", "DS3231 VCC", "DHT22 VCC", "RS485 VCC"]
+    }
+  ],
+  "components": [
+    {"designator": "U1", "name": "ESP32 DEVKIT V1", "footprint": "38-pin 2x19 header"},
+    {"designator": "U2", "name": "Mini MP1584EN buck converter", "footprint": "module footprint"},
+    {"designator": "U3", "name": "AMS1117-3.3", "footprint": "SOT-223"},
+    {"designator": "U4", "name": "TTL to RS485 module", "footprint": "module header"},
+    {"designator": "U5", "name": "DS3231 RTC module", "footprint": "header module"},
+    {"designator": "U6", "name": "0.96 inch I2C OLED", "footprint": "4-pin header"},
+    {"designator": "S1", "name": "DHT22 sensor", "footprint": "3-pin or 4-pin DHT22"},
+    {"designator": "SW1", "name": "RESET tactile switch", "footprint": "6x6mm tactile switch"},
+    {"designator": "SW2", "name": "BOOT/CONFIG tactile switch", "footprint": "6x6mm tactile switch"},
+    {"designator": "D1", "name": "Indicator LED", "footprint": "0805 or 3mm LED"},
+    {"designator": "R1", "name": "LED resistor", "value": "330R"},
+    {"designator": "R2", "name": "DHT22 pull-up", "value": "10k"},
+    {"designator": "J1", "name": "Power input terminal", "footprint": "2-pin 5.08mm"},
+    {"designator": "J2", "name": "RS485 output terminal", "footprint": "4-pin 5.08mm right-angle"},
+    {"designator": "C1", "name": "AMS1117 input capacitor", "value": "10uF"},
+    {"designator": "C2", "name": "AMS1117 output capacitor", "value": "10uF"}
+  ],
+  "esp32PinMap": {
+    "GPIO21": "I2C SDA",
+    "GPIO22": "I2C SCL",
+    "GPIO4": "DHT22 DATA",
+    "GPIO16": "RS485 RO / UART2 RX",
+    "GPIO17": "RS485 DI / UART2 TX",
+    "GPIO27": "RS485 DE/RE",
+    "GPIO0": "BOOT/CONFIG button",
+    "GPIO2": "Indicator LED",
+    "EN": "RESET button"
+  }
+}
+

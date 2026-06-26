@@ -1,0 +1,12 @@
+Paste the EasyEDA shareable project link here after recreating/importing the design in EasyEDA.
+
+Suggested project title:
+SmartData Phase 1 - IoT Edge Gateway PCB - Monour Hosan Saif
+
+Important export files expected by the task:
+1. EasyEDA project link or source JSON.
+2. Schematic PDF.
+3. 2D PCB layout screenshot/export.
+4. 3D PCB render screenshot/export.
+5. BOM CSV.
+

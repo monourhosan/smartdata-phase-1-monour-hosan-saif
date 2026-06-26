@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "author": "Monour Hosan Saif",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -20,
+      "left": 220,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 34,
+      "left": 190,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-dht22",
+      "id": "dht1",
+      "top": 125,
+      "left": 210,
+      "attrs": {}
+    }
+  ],
+  "connections": [
+    ["esp:TX0", "$serialMonitor:RX", "", []],
+    ["esp:RX0", "$serialMonitor:TX", "", []],
+    ["esp:GND.1", "led1:C", "black", []],
+    ["esp:D2", "r1:1", "green", []],
+    ["r1:2", "led1:A", "green", []],
+    ["esp:3V3", "dht1:VCC", "red", []],
+    ["esp:GND.2", "dht1:GND", "black", []],
+    ["esp:D4", "dht1:SDA", "blue", []]
+  ],
+  "dependencies": {}
+}
+
