@@ -1,0 +1,35 @@
+{
+  "project": "ESP32_Industrial_Edge_Gateway",
+  "generated_files": [
+    "BOM.csv",
+    "ESP32_Industrial_Edge_Gateway.kicad_pcb",
+    "ESP32_Industrial_Edge_Gateway.kicad_pro",
+    "EasyEDA_schematic_import.json",
+    "Netlist.csv",
+    "PCB_layout_preview.svg",
+    "PinMap.csv",
+    "README_IMPORT.md"
+  ],
+  "source_basis": [
+    "PCB_2D_Layout.png",
+    "PCB_3D_Render.png",
+    "BOM.csv",
+    "Netlist.csv",
+    "PinMap.csv",
+    "easyeda_rebuild_spec.json"
+  ],
+  "constraints": {
+    "layers": 1,
+    "routing_layer": "B.Cu",
+    "board_size_mm": [
+      140.0,
+      80.0
+    ],
+    "external_3v3_rule": "3V3_EXT is generated from AMS1117 output, not ESP32 3V3 pin"
+  },
+  "validation": {
+    "s_expression_balanced": true,
+    "required_components_present": true,
+    "required_nets_present": true
+  }
+}
